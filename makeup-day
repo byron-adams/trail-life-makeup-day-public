@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# makeup-day launcher: runs makeup_day.py next to this file (follows symlinks). Offline; Python 3 standard library only.
+SELF="$(readlink -f "${BASH_SOURCE[0]}")"
+exec python3 "$(dirname "$SELF")/makeup_day.py" "$@"
